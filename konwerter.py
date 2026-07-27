@@ -6,11 +6,7 @@ stopnie = stopnie.replace(',', '.')
 stopnie = float(stopnie)
 
 
-if jednostka == "k" and stopnie <= 0:
-    print("Nie istnieje taka temperatura!")
-elif jednostka == "c" and stopnie < -273.16:
-    print("Nie istnieje taka temperatura!")
-elif jednostka == "f" and stopnie < -459.69:
+if jednostka == "k" and stopnie <= 0 or jednostka == "c" and stopnie < -273.16 or jednostka == "f" and stopnie < -459.69:
     print("Nie istnieje taka temperatura!")
 else:
     match jednostka:
