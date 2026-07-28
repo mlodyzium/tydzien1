@@ -16,7 +16,7 @@ python symulator_kosci.py
 ```
 
 
-**Filtrowanie listy(filtrowanie_listy.py):**
+**Filtrowanie listy(`filtrowanie_listy.py`):**
     **Główne funkcjonalności:**
 1. **Tworzenie listy słów:**
    * **Dodawanie (`dodaj`):** Pozwala na wprowadzanie kolejnych elementów do listy.
@@ -29,7 +29,7 @@ python symulator_kosci.py
 
 
 
-**Gra Kamień, Papier, Nożyce (gra_kamien_papier.py):**
+**Gra Kamień, Papier, Nożyce (`gra_kamien_papier.py`):**
     **Główne funkcjonalności:**
 1. **Obsługa pętli gry (`user_choice`):** 
    * Pyta użytkownika, czy chce zagrać w grę (`tak`/`nie`).
@@ -47,7 +47,7 @@ python symulator_kosci.py
 
 
 
-**Kalkulator (kalkulator.py):**
+**Kalkulator (`kalkulator.py`):**
     **Główne funkcjonalności:**
 1. **Wprowadzanie danych:**
    * Pobieranie od użytkownika dwóch liczb (`x` i `y`) z możliwością konwersji na liczby zmiennoprzecinkowe (`float`).
@@ -64,8 +64,8 @@ python symulator_kosci.py
 
 
 
-**Konwerter jednostek (konwerter.py):**
-    **Główne funkcjonalności:**
+**Konwerter jednostek (`konwerter.py`):**
+  **Główne funkcjonalności:**
 1. **Wybór jednostek wejściowej i wyjściowej:**
    * Pobieranie jednostki źródłowej (`jednostka`) oraz docelowej (`jednostka1`) spośród: Celsius (`c`), Fahrenheit (`f`), Kelvin (`k`).
    * Formatowanie wprowadzonych znaków (usuwanie spacji, zmiana na małe litery).
@@ -73,16 +73,16 @@ python symulator_kosci.py
    * Pobieranie liczby stopni od użytkownika.
    * Zamiana przecinka na kropkę (`replace(',', '.')`) dla ułatwienia wprowadzania ułamków i konwersja do typu `float`.
 3. **Walidacja fizyczna (Zero Bezwzględne):**
-   * Sprawdzanie, czy wprowadzona temperatura nie jest niższa niż zero bezwzględne (dla Kelwinów $\le 0$, dla Celsjuszy $< -273.16^\circ\text{C}$, dla Fahrenheitów $< -459.69^\circ\text{F}$).
+   * Sprawdzanie, czy wprowadzona temperatura nie jest niższa niż zero bezwzględne (dla Kelwinów `< 0.0`, dla Celsjuszy `< -273.15°C`, dla Fahrenheitów `< -459.67°F`).
    * Wyświetlenie komunikatu o błędzie w przypadku podania nierealnej temperatury.
 4. **Przeliczanie temperatur:**
-   * Wykorzystanie zagnieżdżonych konstrukcji `match/case` do obsługi wszystkich konwersji pomiędzy skalami (Celsjusz $\leftrightarrow$ Fahrenheit $\leftrightarrow$ Kelvin).
+   * Wykorzystanie zagnieżdżonych konstrukcji `match/case` do obsługi wszystkich konwersji pomiędzy skalami (Celsjusz ⇆ Fahrenheit ⇆ Kelvin).
 5. **Prezentacja wyników:**
    * Wyświetlenie informacji o wybranej jednostce bazowej oraz wyliczonej wartości końcowej wraz z odpowiednim symbolem jednostki.
 
 
 
-**licznik słów i liter w tekście (licznik_slow.py):**
+**licznik słów i liter w tekście (`licznik_slow.py`):**
     **Główne funkcjonalności:**
 1. **Pobieranie i wstępne przetwarzanie tekstu:**
    * Pobieranie od użytkownika dowolnego ciągu tekstowego.
@@ -98,7 +98,7 @@ python symulator_kosci.py
 
 
 
-**Kalkulator średniej arytmetycznej ocen (srednia_ocen.py):**
+**Kalkulator średniej arytmetycznej ocen (`srednia_ocen.py`):**
     **Główne funkcjonalności:**
 **Opis działania programu**
 1. **Wprowadzanie ocen:** 
@@ -121,7 +121,7 @@ python symulator_kosci.py
 
 
 
-**Symulator gry w kości (symulator_kosci.py):**
+**Symulator gry w kości (`symulator_kosci.py`):**
     **Główne funkcjonalności:**
 1. **Sterowanie pętlą programu:**
    * Użycie pętli `while` do powtarzania symulacji rzutów tak długo, jak użytkownik odpowiada `tak`.
