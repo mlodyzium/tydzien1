@@ -16,12 +16,10 @@ is_below_absolute_zero = (
     or (jednostka == "f" and stopnie < ABSOLUTE_ZERO_F)  
 )  
 
+
+
+
 if is_below_absolute_zero:  
-    print("Nie istnieje taka temperatura!")  
-
-
-
-if jednostka == "k" and stopnie < 0 or jednostka == "c" and stopnie < -273.16 or jednostka == "f" and stopnie < -459.69:
     print("Nie istnieje taka temperatura!")
 else:
     match jednostka:
