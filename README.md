@@ -1,8 +1,22 @@
 # DZIAŁANIE PROGRAMÓW ORAZ INSTRUKCJA
+## 🚀 Uruchomienie
+
+Wymagany jest **Python 3.11** lub nowszy.
+
+Aby uruchomić wybrany program, otwórz terminal (konsolę) w katalogu projektu i wpisz komendę z nazwą wybranego pliku:
+
+```bash
+python filtrowanie_listy.py
+python gra_kamien_papier.py
+python kalkulator.py
+python konwerter.py
+python licznik_slow.py
+python srednia_ocen.py
+python symulator_kosci.py
+```
 
 
-
-**Filtrowanie listy:**
+**Filtrowanie listy(filtrowanie_listy.py):**
     **Główne funkcjonalności:**
 1. **Tworzenie listy słów:**
    * **Dodawanie (`dodaj`):** Pozwala na wprowadzanie kolejnych elementów do listy.
@@ -15,7 +29,7 @@
 
 
 
-**Gra Kamień, Papier, Nożyce:**
+**Gra Kamień, Papier, Nożyce (gra_kamien_papier.py):**
     **Główne funkcjonalności:**
 1. **Obsługa pętli gry (`user_choice`):** 
    * Pyta użytkownika, czy chce zagrać w grę (`tak`/`nie`).
@@ -33,7 +47,7 @@
 
 
 
-**Kalkulator:**
+**Kalkulator (kalkulator.py):**
     **Główne funkcjonalności:**
 1. **Wprowadzanie danych:**
    * Pobieranie od użytkownika dwóch liczb (`x` i `y`) z możliwością konwersji na liczby zmiennoprzecinkowe (`float`).
@@ -50,7 +64,7 @@
 
 
 
-**Konwerter jednostek:**
+**Konwerter jednostek (konwerter.py):**
     **Główne funkcjonalności:**
 1. **Wybór jednostek wejściowej i wyjściowej:**
    * Pobieranie jednostki źródłowej (`jednostka`) oraz docelowej (`jednostka1`) spośród: Celsius (`c`), Fahrenheit (`f`), Kelvin (`k`).
@@ -68,7 +82,7 @@
 
 
 
-**licznik słów i liter w tekście:**
+**licznik słów i liter w tekście (licznik_slow.py):**
     **Główne funkcjonalności:**
 1. **Pobieranie i wstępne przetwarzanie tekstu:**
    * Pobieranie od użytkownika dowolnego ciągu tekstowego.
@@ -84,23 +98,30 @@
 
 
 
-**Kalkulator średniej arytmetycznej ocen:**
+**Kalkulator średniej arytmetycznej ocen (srednia_ocen.py):**
     **Główne funkcjonalności:**
-1. **Pobieranie i wstępne przetwarzanie tekstu:**
-   * Pobieranie od użytkownika dowolnego ciągu tekstowego.
-   * Usunięcie białych znaków z początku i końca tekstu (`strip()`) oraz konwersja na małe litery (`lower()`).
-2. **Analiza tekstu (obliczenia):**
-   * **Zliczanie słów (`Liczba_slow`):** Podział tekstu na słowa na podstawie spacji (`split()`) i określenie ich liczby.
-   * **Zliczanie znaków/liter (`Liczba_liter`):** Usunięcie wszystkich spacji z tekstu (`replace(" ", "")`) i zliczenie pozostałych znaków.
-3. **Wybór trybu wyświetlania:**
-   * Pobranie od użytkownika informacji, co ma zostać wyświetlone: słowa (`slowa`) czy litery (`litery`).
-   * Normalizacja wprowadzanej komendy (strip i lower).
-4. **Prezentacja wybranego wyniku:**
-   * Wykorzystanie konstrukcji `match/case` do wypisania na ekranie odpowiednio liczby słów lub liczby liter w zależności od wyboru użytkownika.
+**Opis działania programu**
+1. **Wprowadzanie ocen:** 
+   * Użytkownik wpisuje w pętli kolejne oceny w skali od 1 do 6.
+
+2. **Walidacja danych:** 
+   * Program weryfikuje, czy wprowadzona wartość mieści się w dopuszczalnym zakresie (1–6). W przypadku podania błędnej liczby wyświetla stosowny komunikat.
+
+3. **Zakończenie wprowadzania:** 
+   * Po podaniu każdej oceny użytkownik decyduje, czy chce zakończyć wprowadzanie danych (poprzez wpisanie odpowiedzi "tak").
+
+4. **Wyświetlenie posortowanej listy:** 
+   * Przed wyliczeniem wyniku program sortuje zapisane oceny rosnąco i wyświetla je na ekranie.
+
+5. **Obliczenie średniej:** 
+   * Skrypt wylicza i wyświetla średnią arytmetyczną wprowadzonych ocen.
+
+6. **Obsługa braku ocen:** 
+   * Jeśli użytkownik zakończy działanie programu bez podania ani jednej poprawnej oceny, aplikacja poinformuje o tym odpowiednim komunikatem zamiast wywoływać błąd.
 
 
 
-**Symulator gry w kości:**
+**Symulator gry w kości (symulator_kosci.py):**
     **Główne funkcjonalności:**
 1. **Sterowanie pętlą programu:**
    * Użycie pętli `while` do powtarzania symulacji rzutów tak długo, jak użytkownik odpowiada `tak`.
