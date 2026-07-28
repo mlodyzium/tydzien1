@@ -1,8 +1,5 @@
 import random
 
-print("Witaj w symulatorze gry: Kamień, Papier, Nożyce!")
-
-
 # Słownik
 bron = {1: "kamień", 2: "papier", 3: "nożyce"}
 
@@ -55,6 +52,8 @@ def wynik(item, bot):
 # Główny Program
 
 def main():
+    print("Witaj w symulatorze gry: Kamień, Papier, Nożyce!")
+
     while user_choice() == "tak":
         item = user_item()
         bot = bot_losowanie()
