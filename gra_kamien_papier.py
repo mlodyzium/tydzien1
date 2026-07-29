@@ -1,47 +1,70 @@
 import random
 
-print("Witaj w symulatorze gry: Kamień, Papier, Nożyce!")
-
+# Słownik
 bron = {1: "kamień", 2: "papier", 3: "nożyce"}
 
-while True:
-    wybor = input("Czy chcesz zagrać w grę?(tak/nie)").lower().strip()
-    match wybor:
-        case 'tak':
-            bot = random.randint(1,3)
-            narzedzie_txt = input("Wybierz (1)kamień, (2)papier, (3)nożyce: ")
 
-            if not narzedzie_txt.isdigit():
-                print("Bład: podaj liczbę 1,2 lub 3")
-                continue
+# Pobieranie wyboru co do gry użytkownika
 
-            narzedzie = int(narzedzie_txt)
+def user_choice():
+    while True:
+        wybor = input("Czy chcesz zagrać w grę?(tak/nie)").lower().strip()
+        if wybor == "tak" or wybor == "nie":
+            return wybor
+            
+        print("Niepoprawna komenda! Spróbuj ponownie")
 
-            if narzedzie not in [1, 2, 3]:
+
+# Pobieranie narzędzie od użytkownika
+
+
+def user_item():
+    while True:
+        try:
+            item = int(input("Wybierz (1)kamień, (2)papier, (3)nożyce: "))
+            if item not in[1, 2, 3]:
                 print("Bład: Wybierz liczbę od 1 do 3!")
                 continue
-            
-            print(f"Bot wybrał: {bron[bot]}, a ty: {bron[narzedzie]}")
-
-            if bot == narzedzie:
-                print("REMIS!")
-            elif (narzedzie == 1 and bot == 3) or (narzedzie == 2 and bot == 1) or (narzedzie == 3 and bot == 2):
-                print("WYGRAŁEŚ!")
-            else:
-                print("PRZEGRAŁEŚ!")
+            return item
+        except ValueError:
+            print("Bład: Wybierz liczbę od 1 do 3!")
+            continue
 
 
-        case 'nie':
-            print("Dziękujemy za grę!")
-            break
+# Losowanie Liczby Przez Bota
+
+def bot_losowanie():
+    bot = random.randint(1, 3)
+    return bot
+
+
+# Sprawdzanie wyniku
+
+def wynik(item, bot):
+    if bot == item:
+        print("REMIS!")
+    elif (item == 1 and bot == 3) or (item == 2 and bot == 1) or (item == 3 and bot == 2):
+        print("WYGRAŁEŚ!")
+    else:
+        print("PRZEGRAŁEŚ!")
+
+
+# Główny Program
+
+def main():
+    print("Witaj w symulatorze gry: Kamień, Papier, Nożyce!")
+
+    while user_choice() == "tak":
+        item = user_item()
+        bot = bot_losowanie()
+        print(f"Bot wybrał: {bron[bot]}, a ty: {bron[item]}")
+        wynik(item, bot)
         
-        case _:
-            print("Podałeś niepoprawną komendę! Użyj: tak, lub nie!")
-            
 
-        
-            
+    print("Dziękuję za grę!")
 
-            
-            
 
+# Wywołanie programu
+
+if __name__ == "__main__":  
+    main()

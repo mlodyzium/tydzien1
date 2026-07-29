@@ -6,11 +6,20 @@ stopnie = stopnie.replace(',', '.')
 stopnie = float(stopnie)
 
 
-if jednostka == "k" and stopnie <= 0:
-    print("Nie istnieje taka temperatura!")
-elif jednostka == "c" and stopnie < -273.16:
-    print("Nie istnieje taka temperatura!")
-elif jednostka == "f" and stopnie < -459.69:
+ABSOLUTE_ZERO_K = 0.0  
+ABSOLUTE_ZERO_C = -273.15  
+ABSOLUTE_ZERO_F = -459.67
+
+is_below_absolute_zero = (  
+    (jednostka == "k" and stopnie < ABSOLUTE_ZERO_K)  
+    or (jednostka == "c" and stopnie < ABSOLUTE_ZERO_C)  
+    or (jednostka == "f" and stopnie < ABSOLUTE_ZERO_F)  
+)  
+
+
+
+
+if is_below_absolute_zero:  
     print("Nie istnieje taka temperatura!")
 else:
     match jednostka:
@@ -35,7 +44,6 @@ else:
                     print(f"Temperatura w Fahrenheitach wynosi: {(stopnie-273.15)* 1.8 + 32}F")
                 case "c":
                     print(f"Temperatura w Celsjuszach wynosi: {stopnie - 273.15}C")
-
 
 
 
